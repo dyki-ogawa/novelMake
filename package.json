@@ -1,0 +1,13 @@
+{
+  "name": "novel-make",
+  "version": "1.0.0",
+  "description": "タイトルから辻仁成風の短編小説を生成するCLIツール",
+  "main": "generate.js",
+  "type": "module",
+  "scripts": {
+    "generate": "node generate.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
